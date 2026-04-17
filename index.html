@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card — Stage 1B</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <article data-testid="test-profile-card" class="profile-card">
+    <figure>
+      <img data-testid="test-user-avatar" src="https://via.placeholder.com/150" alt="Profile picture of John Doe" />
+    </figure>
+    <div class="content">
+      <h2 data-testid="test-user-name">John Doe</h2>
+      <p data-testid="test-user-bio">A passionate developer who loves building interactive web applications and solving complex problems.</p>
+      <div data-testid="test-user-time" aria-live="polite">Loading...</div>
+      <nav data-testid="test-user-social-links">
+        <a href="https://twitter.com/johndoe" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">Twitter</a>
+        <a href="https://github.com/johndoe" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a>
+        <a href="https://linkedin.com/in/johndoe" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+      <section data-testid="test-user-hobbies">
+        <h3>Hobbies</h3>
+        <ul>
+          <li>Coding</li>
+          <li>Reading</li>
+          <li>Hiking</li>
+        </ul>
+      </section>
+      <section data-testid="test-user-dislikes">
+        <h3>Dislikes</h3>
+        <ul>
+          <li>Spam emails</li>
+          <li>Traffic jams</li>
+          <li>Bad coffee</li>
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <script src="script.js"></script>
+</body>
+</html>
